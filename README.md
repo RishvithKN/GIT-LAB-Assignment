@@ -1,2 +1,2 @@
-Name : Rishvith KN
+NAME : Rishvith KN
 ROLL NO : 39
